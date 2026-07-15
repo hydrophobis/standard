@@ -1,1 +1,1 @@
-powershell -NoProfile -Command "Compress-Archive -Path 'hydro' -DestinationPath 'hydro.zip' -Force"
+powershell -NoProfile -Command "Compress-Archive -Path 'hydro/*' -DestinationPath 'hydro.zip' -Force"

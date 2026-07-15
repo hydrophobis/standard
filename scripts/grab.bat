@@ -2,7 +2,7 @@
 @echo off
 setlocal EnableDelayedExpansion
 
-set "INSTALL_DIR=%~dp0Hydro"
+set "INSTALL_DIR=%~dp0hydro"
 set "REMOTE_META=https://raw.githubusercontent.com/hydrophobis/standard/refs/heads/main/meta.txt"
 
 set "TMP_META=%TEMP%\meta.txt"
