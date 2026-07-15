@@ -1,0 +1,5 @@
+meta_dev.txt
+*.zip
+*.o
+*.exe
+external

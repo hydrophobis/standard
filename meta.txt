@@ -1,0 +1,3 @@
+Name=Hydro
+Version=1.2.19
+Archive=https://github.com/hydrophobis/standard/releases/download/v1.2.19/hydro.zip
